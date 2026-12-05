@@ -7,7 +7,7 @@ export function useAuth(requiredRole?: string) {
   const router = useRouter()
   const [user, setUser] = useState<AuthUser | null>(null)
   const [ready, setReady] = useState(false)
-
+ 
   useEffect(() => {
     const stored = authStore.get()
     if (!stored) { router.replace('/login'); return }
