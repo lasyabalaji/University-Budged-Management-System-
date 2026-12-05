@@ -7,7 +7,7 @@ USE ubms;
 DELIMITER $$
 
 -- --------------------------------------------------------
--- sp_enroll_student
+-- sp_enroll_student 
 -- Inserts one course_registration row per course in the
 -- comma-separated p_course_codes list.
 -- The AFTER INSERT trigger on course_registration automatically
